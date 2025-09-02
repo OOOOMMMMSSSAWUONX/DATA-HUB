@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pay 150 INR</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💳 Pay ₹150 to Get the App</h1>
+    <button id="payBtn">Pay Now</button>
+  </div>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span id="closeBtn">&times;</span>
+      <h2>Scan & Pay</h2>
+      <img src="qr.jpeg" alt="Payment QR" class="qr">
+      <form id="utrForm">
+        <label for="utr">Enter UTR Number:</label><br>
+        <input type="text" id="utr" name="utr" required><br><br>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
